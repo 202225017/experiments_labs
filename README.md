@@ -25,5 +25,20 @@ lab1/
     ├── titanic_student_test_polluted.csv
     └── submit_sample.txt
 lab2/
+├── data/
+│   ├── titanic_student_train_polluted.csv
+│   ├── titanic_student_test_polluted.csv
+│   └── titanic_teacher_test_ground_truth.csv
+├── src/
+│   ├── __init__.py
+│   ├── data_processing.py
+│   ├── experiments.py
+│   ├── numpy_neural_network.py
+│   └── iterative_experiment.py
+├── .gitignore
+├── README.md
+├── requirements.txt
+├── run_experiment.py
+└── run_iterative_comparison.py
 lab3/
 lab4/
