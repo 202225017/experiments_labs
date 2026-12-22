@@ -1,1 +1,18 @@
-# experiments_labs
+# Data Analysis Experiments
+
+This repository contains code and documentation for four data-analysis experiments.
+
+- [Lab 1](./lab1)
+- [Lab 2](./lab2)
+- [Lab 3](./lab3)
+- [Lab 4](./lab4)
+
+Lab 4 focuses on forecasting the next 96 hourly simulated transformer oil temperatures from a 168-step schedule. Its multi-timescale thermal-state TCN ensemble achieves a holdout MAE of 0.619455.
+
+## Repository structure
+
+```text
+lab1/
+lab2/
+lab3/
+lab4/
