@@ -41,4 +41,25 @@ lab2/
 ├── run_experiment.py
 └── run_iterative_comparison.py
 lab3/
+├── .gitignore
+├── README.md
+├── requirements.txt
+├── run_all.py
+├── src/
+│   ├── __init__.py
+│   ├── data_audit.py
+│   ├── download_pretrained_models.py
+│   ├── experiment_classical.py
+│   ├── experiment_transfer.py
+│   ├── experiment_finetune.py
+│   ├── experiment_ensemble_features.py
+│   ├── experiment_dual_backbone.py
+│   ├── experiment_tta_and_heads.py
+│   ├── experiment_feature_mlp.py
+│   ├── final_predict.py
+│   ├── experiment_cifar_pretrained.py
+│   ├── experiment_cifar_finetune.py
+│   └── final_predict_cifar.py
+└── student_package/
+    └── README.md              # dataset placeholder, actual data is ignored
 lab4/
