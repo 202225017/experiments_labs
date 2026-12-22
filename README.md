@@ -13,6 +13,17 @@ Lab 4 focuses on forecasting the next 96 hourly simulated transformer oil temper
 
 ```text
 lab1/
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── titanic_logistic_regression.py
+├── titanic_logistic_regression_v2.py
+├── titanic_logistic_regression_v3.py
+├── titanic_logistic_regression_v4.py
+└── data/
+    ├── titanic_student_train_polluted.csv
+    ├── titanic_student_test_polluted.csv
+    └── submit_sample.txt
 lab2/
 lab3/
 lab4/
