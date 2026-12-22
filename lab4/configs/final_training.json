@@ -1,0 +1,89 @@
+{
+  "input_shape": [168, 6],
+  "output_shape": [96],
+  "validation": {
+    "size": 2200,
+    "split_seed": 2026
+  },
+  "normalization": "training samples only",
+  "loss": "L1Loss",
+  "optimizer": "AdamW with cosine learning-rate decay",
+  "tcns": [
+    {
+      "name": "centered_multithermal_4state",
+      "channels": 128,
+      "driver_variant": 1,
+      "context_mode": "centered",
+      "dropout": 0.07,
+      "global_pool": false,
+      "thermal_head": true,
+      "thermal_states": 4,
+      "initial_lr": 0.0016,
+      "initial_epochs": 14,
+      "fine_tune_lr": 0.00005,
+      "fine_tune_epochs": 5
+    },
+    {
+      "name": "causal_multithermal_4state",
+      "channels": 128,
+      "driver_variant": 1,
+      "context_mode": "causal",
+      "dropout": 0.07,
+      "global_pool": false,
+      "thermal_head": true,
+      "thermal_states": 4,
+      "initial_lr": 0.0016,
+      "initial_epochs": 14,
+      "fine_tune_lr": 0.00005,
+      "fine_tune_epochs": 5
+    },
+    {
+      "name": "causal_multithermal_8state",
+      "channels": 128,
+      "driver_variant": 1,
+      "context_mode": "causal",
+      "dropout": 0.07,
+      "global_pool": false,
+      "thermal_head": true,
+      "thermal_states": 8,
+      "initial_lr": 0.0016,
+      "initial_epochs": 14,
+      "fine_tune_lr": 0.00005,
+      "fine_tune_epochs": 5
+    },
+    {
+      "name": "global_multithermal_8state",
+      "channels": 128,
+      "driver_variant": 1,
+      "context_mode": "causal",
+      "dropout": 0.07,
+      "global_pool": true,
+      "thermal_head": true,
+      "thermal_states": 8,
+      "initial_lr": 0.0016,
+      "initial_epochs": 14,
+      "fine_tune_lr": 0.00005,
+      "fine_tune_epochs": 5
+    },
+    {
+      "name": "driver2_multithermal_4state",
+      "channels": 128,
+      "driver_variant": 2,
+      "context_mode": "causal",
+      "dropout": 0.07,
+      "global_pool": false,
+      "thermal_head": true,
+      "thermal_states": 4,
+      "initial_lr": 0.0016,
+      "initial_epochs": 14,
+      "fine_tune_lr": 0.00005,
+      "fine_tune_epochs": 5
+    }
+  ],
+  "final_full_data_adapter": {
+    "epochs": 3,
+    "initial_lr": 0.00003,
+    "reuse_original_normalization": true
+  }
+}
+

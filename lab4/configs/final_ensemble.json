@@ -1,0 +1,69 @@
+{
+  "experiment": "lab4-transformer-oil-temperature",
+  "validation_samples": 2200,
+  "validation_mae": 0.6194549666054081,
+  "selection": "40 repeated half-split nested simplex weight validation",
+  "weights_are_normalized_at_runtime": true,
+  "members": [
+    {
+      "name": "causal_tcn_c128_seed1",
+      "checkpoint": "work/models/tcn_c128_full_v2_best.pt",
+      "weight": 0.061993,
+      "development_validation_mae": 0.6451972126960754
+    },
+    {
+      "name": "causal_tcn_c128_seed2",
+      "checkpoint": "work/models/tcn_c128_seed2_full_best.pt",
+      "weight": 0.008584,
+      "development_validation_mae": 0.649648904800415
+    },
+    {
+      "name": "centered_tcn_c128_seed1",
+      "checkpoint": "work/models/tcn_centered_c128_full_best.pt",
+      "weight": 0.005931,
+      "development_validation_mae": 0.652168869972229
+    },
+    {
+      "name": "centered_tcn_c128_seed2",
+      "checkpoint": "work/models/tcn_centered_c128_seed2_full_best.pt",
+      "weight": 0.119886,
+      "development_validation_mae": 0.6486952304840088
+    },
+    {
+      "name": "global_pool_tcn_c128",
+      "checkpoint": "work/models/tcn_global_c128_full_best.pt",
+      "weight": 0.005592,
+      "development_validation_mae": 0.6511425971984863
+    },
+    {
+      "name": "centered_multithermal_4state",
+      "checkpoint": "work/models/tcn_multithermal_full_best.pt",
+      "weight": 0.105277,
+      "development_validation_mae": 0.6338486671447754
+    },
+    {
+      "name": "causal_multithermal_4state",
+      "checkpoint": "work/models/tcn_multithermal_causal_full_best.pt",
+      "weight": 0.169604,
+      "development_validation_mae": 0.6288936138153076
+    },
+    {
+      "name": "causal_multithermal_8state",
+      "checkpoint": "work/models/tcn_multithermal8_causal_full_best.pt",
+      "weight": 0.133976,
+      "development_validation_mae": 0.6295949220657349
+    },
+    {
+      "name": "global_multithermal_8state",
+      "checkpoint": "work/models/tcn_global_multithermal8_causal_full_best.pt",
+      "weight": 0.19653,
+      "development_validation_mae": 0.6287188529968262
+    },
+    {
+      "name": "driver2_multithermal_4state",
+      "checkpoint": "work/models/tcn_multithermal_driver2_causal_full_best.pt",
+      "weight": 0.192625,
+      "development_validation_mae": 0.6307271718978882
+    }
+  ]
+}
