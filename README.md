@@ -63,3 +63,31 @@ lab3/
 └── student_package/
     └── README.md              # dataset placeholder, actual data is ignored
 lab4/
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── configs/
+│   ├── final_ensemble.json
+│   └── final_training.json
+├── docs/
+│   └── experiment_summary.md
+├── scripts/
+│   ├── eda.py
+│   ├── baseline_ridge.py
+│   ├── pooled_ridge.py
+│   ├── tcn_model.py
+│   ├── gru_model.py
+│   ├── transformer_model.py
+│   ├── residual_tcn.py
+│   ├── generate_base_train.py
+│   ├── ensemble_cv.py
+│   ├── make_submission.py
+│   ├── residual_scan.py
+│   ├── dynamic_stack.py
+│   ├── dynamic_gate_cv.py
+│   └── meta_offset.py
+├── tests/
+│   └── test_models.py
+└── tools/
+    ├── verify_environment.py
+    └── verify_submission.py
